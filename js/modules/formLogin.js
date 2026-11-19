@@ -1,4 +1,6 @@
 import { loginUser } from "./auth.js"
+import { mostrarSucesso } from "./toasts.js";
+import { mostrarErro } from "./toasts.js";
 
 export default function initFormLogin() {
     const form = document.getElementById('formLogin');
@@ -13,14 +15,15 @@ export default function initFormLogin() {
         try {
             await loginUser (email,senha);
             window.location.replace("home.html");
+            
         } catch (error) {
             if (error.code === "auth/network-request-failed") {
-                mensagemError.textContent = "Sem conexão. Verifique a sua internet"
+                mostrarErro("Sem conexão. Verifique a sua internet")
             } else if (error.code === "auth/too-many-requests") {
-                mensagemError.textContent = "Muitas tentativas. Tente novamente em alguns minutos."
+                mostrarErro("Muitas tentativas. Tente novamente em alguns minutos.")
             } else {
-                mensagemError.textContent = "Email ou senha incorreto, verifique novamente os seu dados."
+                mostrarErro("Email ou senha incorreto, verifique novamente os seu dados.")
             }
         }
     })
-}
+};

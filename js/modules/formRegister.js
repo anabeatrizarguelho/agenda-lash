@@ -14,9 +14,10 @@ export default function initFormRegister() {
 
         try {
             const user = await registerUser(email,senha);
-            console.log("Deu certo!", user);
+            mostrarSucesso("Conta criada com sucesso!")
         } catch (error) {
-            console.log("Deu erro!", error.code);
+            error.code === "auth/network-request-failed"
+            mostrarErro("Sem conexão. Verifique a sua internet")
         };
     })
 }
