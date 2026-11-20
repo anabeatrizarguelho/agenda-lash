@@ -1,3 +1,12 @@
+/* 
+https://www.gstatic.com/firebasejs/10.12.0/)
+
+Link	O que traz
+.../firebase-app.js	- Núcleo (initializeApp)
+.../firebase-auth.js - Autenticação (login, cadastro, logout)
+.../firebase-firestore.js	- Banco de dados (onde vão ficar as clientes)
+*/
+
 import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-app.js";
 import { getAuth } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-auth.js";
 import { getFirestore } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore.js";

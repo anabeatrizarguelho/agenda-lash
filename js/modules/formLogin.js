@@ -1,5 +1,4 @@
 import { loginUser } from "./auth.js"
-import { mostrarSucesso } from "./toasts.js";
 import { mostrarErro } from "./toasts.js";
 
 export default function initFormLogin() {
