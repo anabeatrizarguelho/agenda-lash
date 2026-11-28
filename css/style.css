@@ -75,6 +75,11 @@ section p {
 }
 
 @media (max-width: 600px) {
+    main {
+        height: 100%;
+    }
+
+
     main h1 {
         font-size: 30px;
         text-align: center;
@@ -91,10 +96,11 @@ section p {
     }
 
     section {
-        display: block;
+        display: none;
     }
 
     section div {
+        margin-bottom: 3rem;
         padding-bottom: 1.5rem;
     }
 }
